@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-telus-purple: #4B286D;
+  --color-telus-green: #2B8000;
+  --color-telus-light-purple: #F7F5F9;
+  --color-telus-pastel-purple: #F3EBF6;
+  --color-telus-pastel-green: #F0F7ED;
+  --color-telus-pastel-gray: #F8F9FA;
+  --color-telus-lavender: #E6D9EC;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 font-sans antialiased;
+  }
+}
+
+.data-row {
+  @apply grid grid-cols-[1fr_2fr_1.5fr_1.5fr_1fr] p-4 border-b border-gray-200 transition-all cursor-pointer hover:bg-telus-light-purple;
+}
+
+.col-header {
+  @apply font-mono text-[10px] uppercase tracking-wider text-gray-500 font-medium;
+}
+
+.prose-telus h1, .prose-telus h2, .prose-telus h3 {
+  @apply font-black text-telus-purple mt-4 mb-2;
+}
+
+.prose-telus p {
+  @apply mb-2 leading-relaxed;
+}
+
+.prose-telus ul, .prose-telus ol {
+  @apply ml-4 mb-3 space-y-1 list-disc;
+}
+
+.prose-telus strong {
+  @apply text-telus-purple font-black;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-telus-purple/10 rounded-full;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  @apply bg-telus-purple/20;
+}
